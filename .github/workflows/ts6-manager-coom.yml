@@ -93,7 +93,7 @@ jobs:
           sha="$(git -C source rev-parse --short=12 HEAD)"
           date_tag="$(date -u +%Y%m%d)"
           ref_tag="$(printf '%s' '${{ needs.resolve.outputs.fork_ref }}' | tr '/:@ ' '----' | tr -cd 'A-Za-z0-9_.-')"
-          patch_tag="homelab1"
+          patch_tag="homelab2"
           {
             echo "sha=${sha}"
             echo "tags<<EOF"
